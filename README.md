@@ -15,7 +15,7 @@ Uma operação nacional de comércio eletrônico precisa compreender seus princi
 ---
 
 Segue o Link Look Studio:
-[https://datastudio.google.com/reporting/d7d8638c-1873-4bfe-96a3-467210d7cebd](https://datastudio.google.com/reporting/d7d8638c-1873-4bfe-96a3-467210d7cebd](https://datastudio.google.com/reporting/d7d8638c-1873-4bfe-96a3-467210d7cebd)
+https://datastudio.google.com/reporting/d7d8638c-1873-4bfe-96a3-467210d7cebd
 
 ## 🗂️ Estrutura do Repositório
 
